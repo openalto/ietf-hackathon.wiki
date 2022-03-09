@@ -1,0 +1,12 @@
+**03/09/2022**
+---------------
+
+- Welcome statement
+    - Motivation
+    - Approach: team, project management, philosophy
+- Project management
+    - Tools
+    - Documentation
+- IETF 113 Hackathon
+    - The "113 ALTO Story"
+    - tasks scoping and Github tickets assignments
