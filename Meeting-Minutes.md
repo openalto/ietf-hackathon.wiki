@@ -7,6 +7,7 @@
     - Motivation
     - Approach: team, project management, philosophy
 - Project management
+    - Meetings the next two weeks
     - Tools
     - Documentation
 - IETF 113 Hackathon
