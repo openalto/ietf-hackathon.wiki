@@ -12,6 +12,8 @@
     - Documentation
 - IETF 113 Hackathon
     - The "113 ALTO Hackathon Story"
-    - tasks scoping and Github tickets assignments
+    - Tasks scoping and Github tickets assignments
 
 **Minutes:**
+- We covered all the items in the agenda.
+- Tomorrow we will continue working on "Tasks scoping and Github tickets assignments"
