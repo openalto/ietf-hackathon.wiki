@@ -6,6 +6,8 @@
     - The "113 ALTO Hackathon Story"
     - Tasks scoping and Github tickets assignments
 
+**AIs:**
+- Check if students can make Mon 9am for kickoff
 
 **03/09/2022**
 ---------------
