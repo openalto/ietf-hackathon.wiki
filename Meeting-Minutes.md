@@ -1,3 +1,14 @@
+**03/11/2022**
+---------------
+**Agenda:**
+
+- Kickoff logistics
+
+- IETF 113 Hackathon
+    - The "113 ALTO Hackathon Story"
+    - Tasks scoping and Github tickets assignments
+
+
 **03/10/2022**
 ---------------
 **Agenda:**
