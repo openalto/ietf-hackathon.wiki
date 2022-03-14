@@ -1,3 +1,20 @@
+**03/14/2022**
+---------------
+**Agenda:**
+
+- Welcome statement
+    - Motivation
+    - What is ALTO?
+    - The ALTO Code Base Project
+- Project management
+    - Approach: team, project management, philosophy
+    - Tools
+    - Documentation
+    - Meetings the next two weeks
+- IETF 113 Hackathon
+    - The "113 ALTO Hackathon Story"
+    - Tasks scoping and Github tickets assignments
+
 **03/11/2022**
 ---------------
 **Agenda:**
@@ -17,7 +34,7 @@
     - The "113 ALTO Hackathon Story"
     - Tasks scoping and Github tickets assignments
 
-**AIs:**
+**TODOs:**
 - Check if students can make Mon 9am for kickoff
 
 **03/09/2022**
