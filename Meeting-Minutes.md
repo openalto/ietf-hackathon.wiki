@@ -35,9 +35,6 @@
     - The "113 ALTO Hackathon Story"
     - Tasks scoping and Github tickets assignments
 
-**TODOs:**
-- Check if students can make Mon 9am for kickoff
-
 **03/09/2022**
 ---------------
 
@@ -55,5 +52,5 @@
     - Tasks scoping and Github tickets assignments
 
 **Minutes:**
-- We covered all the items in the agenda.
+- Covered all the items in the agenda.
 - Tomorrow we will continue working on "Tasks scoping and Github tickets assignments"
