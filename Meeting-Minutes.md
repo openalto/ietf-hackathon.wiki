@@ -12,6 +12,7 @@
     - Documentation
     - Meetings the next two weeks
 - IETF 113 Hackathon
+    - Allocate time to do a first dry run
     - The "113 ALTO Hackathon Story"
     - Tasks scoping and Github tickets assignments
 
