@@ -1,3 +1,13 @@
+**03/15/2022**
+---------------
+**Agenda:**
+
+- Wed 2nd kickoff logistics
+- Dry runs
+- Around the table status update
+- Tasks scoping and Github tickets assignments
+- Hackathon logistics
+
 **03/14/2022**
 ---------------
 **Agenda:**
