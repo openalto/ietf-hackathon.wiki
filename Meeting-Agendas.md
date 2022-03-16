@@ -1,3 +1,22 @@
+**03/16/2022**
+---------------
+**Agenda:**
+
+- Welcome statement
+    - Motivation
+    - What is ALTO?
+    - The ALTO Code Base Project
+- Project management
+    - Approach: team, project management, philosophy
+    - Tools
+    - Documentation
+    - Meetings the next days and hackathon logistics
+- IETF 113 Hackathon
+    - Allocate time to do a first dry run
+    - The "113 ALTO Hackathon Story"
+    - Tasks scoping and Github tickets assignments
+
+
 **03/15/2022**
 ---------------
 **Agenda:**
