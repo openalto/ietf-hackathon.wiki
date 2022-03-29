@@ -2,7 +2,7 @@
 ---------------
 **Agenda:**
 
-- Set up time for meetings that work for all
+- Set up meeting times (day/time) that works for all
 - Goals IETF Hackathon 114
 - EPIC and Sprint planning for Hackathon 114
 
