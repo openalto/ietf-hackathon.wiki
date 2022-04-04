@@ -1,3 +1,13 @@
+**04/04/2022**
+---------------
+**Agenda:**
+
+- Confirm meeting times (Mon 9:00-10:00am EST and Thu 10:00-10:30am) work for all
+- Archive all completed ticket into the HKT113 dashboard
+- Discuss status of OpenALTO code base in https://github.com/openalto
+- Discuss stories for HKT114
+- Ticket assignments
+
 **03/29/2022**
 ---------------
 **Agenda:**
