@@ -3,8 +3,9 @@
 **Agenda:**
 
 - Confirm meeting times (Mon 9:00-10:00am EST and Thu 10:00-10:30am) work for all
-- Archive all completed ticket into the HKT113 dashboard
-- Discuss status of OpenALTO code base in https://github.com/openalto
+- Archive all completed tickets into the HKT113 dashboard
+- Development and code review process
+- Status of OpenALTO code base in https://github.com/openalto
 - Discuss stories for HKT114
 - Ticket assignments
 
