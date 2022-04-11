@@ -1,3 +1,11 @@
+**04/11/2022**
+---------------
+**Agenda:**
+
+- Quick around the table status update.
+- Code review: https://github.com/openalto/alto/pull/5 (Change architecture to separate parser logic from server logic).
+- Hackathon 114 stories: (1) Rucio/CERN, (2) 5G, Edge Computing, SRv6/PCE.
+
 **04/04/2022**
 ---------------
 **Agenda:**
