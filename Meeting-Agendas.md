@@ -1,3 +1,10 @@
+**04/14/2022**
+---------------
+**Agenda:**
+- Quick around the table status update
+- Staffing
+- Currently work in progress tickets
+
 **04/11/2022**
 ---------------
 **Agenda:**
