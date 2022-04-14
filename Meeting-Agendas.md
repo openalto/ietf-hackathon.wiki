@@ -5,6 +5,7 @@
 - Quick around the table status update
 - Staffing
 - Currently work in progress tickets
+- Proposed deadlines
 
 **04/11/2022**
 ---------------
