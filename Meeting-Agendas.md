@@ -1,7 +1,7 @@
 **04/14/2022**
 ---------------
 **Agenda:**
-- Suggestion to move to 1 full our on Thursdays 9:30am to 10:30am EST
+- Monday 9-10am, Wed 9-9:30am, Thu 10-10:30am EST
 - Quick around the table status update
 - Staffing
 - Currently work in progress tickets
