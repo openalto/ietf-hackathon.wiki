@@ -1,3 +1,11 @@
+**04/18/2022**
+---------------
+**Agenda:**
+- Quick around the table status update
+- Plan for the 4/21 sync up with Mario (the app-level queue status protocol as an ALTO service)
+- Plan for the larger 4/27 CERN meeting (Wednesday next week)
+- Go over the discussion on architecture
+
 **04/14/2022**
 ---------------
 **Agenda:**
