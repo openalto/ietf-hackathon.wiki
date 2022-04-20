@@ -1,3 +1,11 @@
+**04/20/2022**
+---------------
+**Agenda:**
+- Quick around the table status update
+- John Graham asked whether we can start using PRP Kubernetes dev environment
+- Plan for the 4/21 sync up with Mario (the app-level queue status protocol as an ALTO service)
+- Plan for the larger 4/27 CERN meeting (Wednesday next week)
+
 **04/18/2022**
 ---------------
 **Agenda:**
