@@ -1,3 +1,9 @@
+**04/25/2022**
+---------------
+**Agenda:**
+- Quick around the table status update
+- Initial status of DOMA presentation (Wednesday at 10:00 AM ET this week)
+
 **04/20/2022**
 ---------------
 **Agenda:**
