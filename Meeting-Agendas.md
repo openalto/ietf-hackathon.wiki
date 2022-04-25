@@ -2,6 +2,7 @@
 ---------------
 **Agenda:**
 - Quick around the table status update
+- Show FTS3 scheduler code
 - Ticket #20: John Graham asked whether we can start using PRP Kubernetes dev environment
 - Initial status and scope of DOMA presentation (Wednesday at 10:00 AM ET this week)
 - Architecture discussion
