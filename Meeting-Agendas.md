@@ -2,7 +2,7 @@
 ---------------
 **Agenda:**
 - PRs status:
-    - Rucio PR: https://github.com/openalto/alto/pull/5
+    - Rucio PR: https://github.com/rucio/rucio/pull/5364
     - ALTO parser logic: https://github.com/openalto/alto/pull/5
     - Docs: https://github.com/openalto/ietf-hackathon/pull/44
 - New student to work on devops
