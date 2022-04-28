@@ -1,3 +1,14 @@
+**04/28/2022**
+---------------
+**Agenda:**
+- PRs status:
+    - Rucio PR: https://github.com/openalto/alto/pull/5
+    - ALTO parser logic: https://github.com/openalto/alto/pull/5
+    - Docs: https://github.com/openalto/ietf-hackathon/pull/44
+- New student to work on devops
+- Quick around the table status update
+- Wrap up and next tasks
+
 **04/25/2022**
 ---------------
 **Agenda:**
