@@ -4,6 +4,7 @@
 - Quick around the table status update
 - Architecture
 - Rucio / FTS 114 Hackathon story
+- SIGCOMM'22 NAI submission
 - Wrap up and next tasks
 
 **04/28/2022**
