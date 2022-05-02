@@ -1,6 +1,14 @@
 **04/28/2022**
 ---------------
 **Agenda:**
+- Quick around the table status update
+- Architecture
+- Rucio / FTS 114 Hackathon story
+- Wrap up and next tasks
+
+**04/28/2022**
+---------------
+**Agenda:**
 - PRs status:
     - Rucio PR: https://github.com/rucio/rucio/pull/5364
     - ALTO parser logic: https://github.com/openalto/alto/pull/5
