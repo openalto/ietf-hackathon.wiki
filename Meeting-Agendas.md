@@ -1,3 +1,5 @@
+Note: please do not use this page anymore. For better team visibility, we moved the agenda and minutes to this page: https://github.com/ietf-wg-alto/wg-materials/blob/main/meetings-ietf-alto/ietf-openalto-2022.md
+
 **05/02/2022**
 ---------------
 **Agenda:**
